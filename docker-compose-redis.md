@@ -15,3 +15,10 @@ And here’s all you need to change to set a custom password:
     ports:
       - '6379:6379'
 ```
+
+login ke redis-server dengan password
+
+```
+ redis-cli -h nominatim.aerogpstrack.com -p 6379 -a xxxxx
+xxxx adalah password
+```
