@@ -26,23 +26,28 @@ Setting up a database in Docker is simply building a container based on a MySQL 
 
 Note: This tutorial assumes you already have Docker on your system. If you don't have the software, take a look at one of our articles on how to install Docker on CentOS, installing Docker on Ubuntu, or Docker guides for other operating systems.
 
-Step 1: Pull the MySQL Docker Image
-1. Start by pulling the appropriate Docker image for MySQL. You can download a specific version or opt for the latest release as seen in the following command:
+**Step 1: Pull the MySQL Docker Image**
 
+1. Start by pulling the appropriate Docker image for MySQL. You can download a specific version or opt for the latest release as seen in the following command:
+```
 sudo docker pull mysql/mysql-server:latest
+```
 If you want a particular version of MySQL, replace latest with the version number.
 
 Pull MySQL Docker image for MySQL Docker container.
 2. Verify the image is now stored locally by listing the downloaded Docker images:
-
+```
 sudo docker images
+```
 The output should include mysql/mysql-server among the listed images.
 
 Checking whether MySQL Docker image is part of local repository.
 Step 2: Deploy the MySQL Container
 1. Once you have the image, move on to deploying a new MySQL container with:
-
+```
 sudo docker run --name=[container_name] -d [image_tag_name]
+```
+
 Replace [container_name] with the name of your choice. If you do not provide a name, Docker generates a random one.
 The -d option instructs Docker to run the container as a service in the background.
 Replace [image_tag_name] with the name of the image downloaded in Step 1.
