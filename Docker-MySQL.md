@@ -42,7 +42,9 @@ sudo docker images
 The output should include mysql/mysql-server among the listed images.
 
 Checking whether MySQL Docker image is part of local repository.
-Step 2: Deploy the MySQL Container
+
+**Step 2: Deploy the MySQL Container**
+
 1. Once you have the image, move on to deploying a new MySQL container with:
 ```
 sudo docker run --name=[container_name] -d [image_tag_name]
@@ -61,7 +63,7 @@ docker ps
 You should see the newly created container listed in the output. It includes container details, one being the status of this virtual environment. The status changes from health: starting to healthy, once the setup is complete.
 
 A command for running a MySQL container and checking the container state.
-Step 3: Connect to the MySQL Docker Container
+**Step 3: Connect to the MySQL Docker Container**
 1. Before you can connect the MySQL server container with the host, you need to make sure the MySQL client package is installed:
 ```
 apt-get install mysql-client
